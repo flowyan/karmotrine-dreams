@@ -85,6 +85,7 @@ sealed class Loader(val id: String) {
 							modId = it.modid.get(),
 							side = it.environment.get().uppercase(Locale.ROOT),
 							versionRange = it.forgeLikeVersionRange.get(),
+							ordering = it.ordering.get(),
 							mandatory = type == "required",
 							type = type
 						)

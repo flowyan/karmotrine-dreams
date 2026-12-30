@@ -49,12 +49,14 @@ abstract class Dependency @Inject constructor(val name: String) {
 	abstract val curseforge: Property<String>
 	abstract val fabricLikeVersionRange: Property<String>
 	abstract val forgeLikeVersionRange: Property<String>
+	abstract val ordering: Property<String>
 	abstract val environment: Property<String>
 
 	init {
 		modid.convention(name)
 		fabricLikeVersionRange.convention("*")
 		forgeLikeVersionRange.convention("(,]")
+		ordering.convention("NONE")
 		environment.convention("both")
 	}
 
