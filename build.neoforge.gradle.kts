@@ -19,6 +19,11 @@ platform {
 		required("neoforge") {
 			forgeLikeVersionRange.set("[${prop("deps.neoforge")},)")
 		}
+		required("kaleidoscope_tavern") {
+			slug(curseforgeSlug = "kaleidoscope-tavern", modrinthSlug = "kaleidoscopetavern")
+			forgeLikeVersionRange = "[${prop("deps.kaleidoscopetavern")},)"
+			ordering = "AFTER"
+		}
 	}
 }
 
@@ -67,6 +72,8 @@ repositories {
 dependencies {
 	// implementation(libs.moulberry.mixinconstraints)
 	// jarJar(libs.moulberry.mixinconstraints)
+
+	implementation("maven.modrinth:r9RZvhiJ:W9ILsQt7")
 }
 
 tasks.named("createMinecraftArtifacts") {
