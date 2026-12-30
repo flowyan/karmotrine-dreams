@@ -4,7 +4,6 @@ package dev.flwn.karmotrinedreams.platform.neoforge;
 
 import net.neoforged.fml.common.EventBusSubscriber;
 
-@EventBusSubscriber
 public class NeoforgeEventSubscriber {
 
 }
