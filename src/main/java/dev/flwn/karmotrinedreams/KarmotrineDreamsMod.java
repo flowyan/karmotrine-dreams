@@ -2,7 +2,7 @@ package dev.flwn.karmotrinedreams;
 
 import dev.flwn.karmotrinedreams.platform.Platform;
 
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -48,19 +48,19 @@ public class KarmotrineDreamsMod {
 		 *///?}
 	}
 
-	public static Identifier id(String path) {
+	public static ResourceLocation id(String path) {
 		//? > 1.19.2 {
-		return Identifier.fromNamespaceAndPath(MOD_ID, path);
+		return ResourceLocation.fromNamespaceAndPath(MOD_ID, path);
 		 //?} <= 1.19.2 {
-		/*return new Identifier(MOD_ID, path);
+		/*return new ResourceLocation(MOD_ID, path);
 		*///?}
 	}
 
-	public static Identifier id(String namespace, String path) {
+	public static ResourceLocation id(String namespace, String path) {
 		//? > 1.19.2 {
-		return Identifier.fromNamespaceAndPath(namespace, path);
+		return ResourceLocation.fromNamespaceAndPath(namespace, path);
 		 //?} <= 1.19.2 {
-		/*return new Identifier(namespace, path);
+		/*return new ResourceLocation(namespace, path);
 		*///?}
 	}
 }
